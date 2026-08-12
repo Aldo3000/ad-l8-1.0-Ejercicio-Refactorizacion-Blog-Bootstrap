@@ -1,0 +1,99 @@
+/* GENERAL */
+
+body {
+  margin: 0;
+  background-color: #212529;
+  color: white;
+}
+
+
+/* HEADER */
+
+.site-header {
+  background-color: #212529;
+}
+
+.site-header h1 {
+  text-decoration: underline;
+  text-decoration-color: #dc3545;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+  border: 2px solid #212529;
+}
+
+.navbar .nav-link {
+  font-size: 1.5rem;
+  color: #000000;
+  margin: 0 10px;
+}
+
+.navbar .nav-link:hover {
+  color: #dc3545;
+}
+
+.active-page {
+  color: #dc3545 !important;
+  font-weight: bold;
+}
+
+
+/* SIDEBARS */
+
+.sidebar {
+  background-color: #f8f9fa;
+  color: #000000;
+  min-height: 500px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  border: 1px solid #000000;
+}
+
+
+/* MAIN CONTENT */
+
+.content-area {
+  background-color: #f8f9fa;
+  color: #000000;
+  min-height: 500px;
+  padding: 40px;
+}
+
+
+/* FOOTER */
+
+.footer {
+  background-color: #f8f9fa;
+  color: #000000;
+  border-top: 2px solid #000000;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .site-header h1 {
+    font-size: 3rem;
+  }
+
+  .navbar .nav-link {
+    font-size: 1.2rem;
+  }
+
+  .sidebar {
+    min-height: 150px;
+  }
+
+  .content-area {
+    min-height: 400px;
+  }
+
+}
